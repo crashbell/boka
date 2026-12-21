@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boka: talk to your PC</title>
-<meta name="description" content="Boka is a voice and text assistant for Windows. Ask out loud, and it opens apps, arranges windows, writes notes and reads your screen. Free 7-day trial.">
+<meta name="description" content="Boka is a voice and text assistant for Windows and Mac. Ask out loud, and it opens apps, arranges windows, writes notes and reads your screen. Free 7-day trial.">
 <link rel="icon" href="boka-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -21,6 +21,7 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 .band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1180px;margin-inline:auto}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.soon{opacity:.6;pointer-events:none;cursor:default}
 .btn:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
 .primary{background:#fff;color:#2a1d78}.primary:hover{background:#eef0ff}
 .ghost{border-color:rgba(255,255,255,.55);color:#fff}.ghost:hover{background:rgba(255,255,255,.1)}
@@ -117,19 +118,19 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
 <header>
   <a class="logo" href="#top"><img src="boka-512.png" alt="">Boka</a>
   <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-  <a class="btn primary" href="https://github.com/crashbell/boka/releases/download/v1.0.0/Boka-Setup-1.0.0.exe">Download</a>
+  <a class="btn primary" href="#download">Download</a>
 </header>
 
 <section class="band hero" id="top">
   <div class="wrap">
     <div>
       <h1>Talk to your PC.<br>It does the clicking.</h1>
-      <p class="lead">Boka is a free assistant for Windows that works your computer for you. Say what you need, or type it: Boka opens apps, arranges windows, writes notes and reads your screen while you watch.</p>
+      <p class="lead">Boka is a free assistant for Windows and Mac that works your computer for you. Say what you need, or type it: Boka opens apps, arranges windows, writes notes and reads your screen while you watch.</p>
       <div class="ctas">
-        <a class="btn primary" href="https://github.com/crashbell/boka/releases/download/v1.0.0/Boka-Setup-1.0.0.exe">Download free for Windows</a>
-        <a class="btn ghost" href="#pricing">See pricing</a>
+        <a class="btn primary" href="https://github.com/crashbell/boka/releases/download/v1.0.0/Boka-Setup-1.0.0.exe">Download for Windows</a>
+        <a class="btn ghost soon" href="#download">Mac: coming soon</a>
       </div>
-      <div class="note">Free with an AI that runs on your PC. Boka Pro for cloud AI: $19.99 once. Windows 11, 64-bit.</div>
+      <div class="note">Free with an AI that runs on your computer. Windows 11 (64-bit) or macOS 14 or later. Boka Pro for cloud AI: $19.99 once, on Windows.</div>
     </div>
     <div class="screen" role="img" aria-label="A Windows desktop: the user says 'Boka, write today's to-do list in a new note', and Boka has opened a note with the list and shows a short reply next to its small dot in the corner.">
       <div class="desk">
@@ -188,7 +189,7 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
       <li><b>Stops the moment you move</b><span class="muted">Touch the mouse or keyboard, or say "Boka, stop", and it stops.</span></li>
       <li><b>Asks before anything final</b><span class="muted">Before it sends, submits, buys or deletes, Boka asks you first.</span></li>
       <li><b>Your voice stays on your PC</b><span class="muted">Speech recognition runs locally. Recordings are never uploaded.</span></li>
-      <li><b>No tracking</b><span class="muted">No analytics, no ads. Your AI keys are kept in Windows Credential Manager.</span></li>
+      <li><b>No tracking</b><span class="muted">No analytics, no ads. Your AI keys are kept in your system's secure store (Windows Credential Manager or the macOS Keychain).</span></li>
     </ul>
   </div>
 </section>
@@ -208,7 +209,7 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
       <h2>Free to use. Pro when you want more power.</h2>
       <p style="font-size:17px;max-width:32em">Boka is free with an AI that runs on your own PC. Boka Pro is the full app: the big cloud AI services, which are faster and better at hard tasks, plus tools for forms, tables, files, drawing and long multi-step jobs. Try Pro free for 7 days, then pay once and keep it.</p>
       <div class="req">
-        <div><b>Windows 11</b><span>64-bit</span></div>
+        <div><b>Windows 11 or macOS 14+</b><span>64-bit Windows, or a recent Mac</span></div>
         <div><b>4-core CPU, 8 GB RAM</b><span>For cloud AI. A local AI wants more: a graphics card or 16 GB+ RAM.</span></div>
         <div><b>About 246 MB</b><span>Plus a 100 MB speech model</span></div>
         <div><b>Microphone</b><span>Optional: typing works too</span></div>
@@ -224,7 +225,7 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
       <div class="card pro">
         <h3>Boka Pro</h3>
         <div class="amt">$19.99<small> once</small></div>
-        <ul><li>Everything in Boka, and it takes over Boka's settings</li><li>Cloud AI: OpenAI, Claude, Gemini and more</li><li>Fills whole forms, copies tables, reads and saves files</li><li>Drawing, diagrams and long multi-step tasks</li><li>7-day free trial, then pay once; updates included</li></ul>
+        <ul><li>Windows, from the Microsoft Store</li><li>Everything in Boka, and it takes over Boka's settings</li><li>Cloud AI: OpenAI, Claude, Gemini and more</li><li>Fills whole forms, copies tables, reads and saves files</li><li>Drawing, diagrams and long multi-step tasks</li><li>7-day free trial, then pay once; updates included</li></ul>
         <a class="btn solid" href="https://apps.microsoft.com/detail/9PN97H44S2S6">Try Pro free for 7 days</a>
         <a class="btn outline" href="https://apps.microsoft.com/detail/9PN97H44S2S6">Buy Pro now</a>
       </div>
@@ -242,16 +243,17 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
     <details><summary>Can it do things I didn't ask for?</summary><p>Boka acts only on your request, works in new windows rather than your open documents, stops when you move the mouse, and asks before it sends, submits, buys or deletes anything.</p></details>
     <details><summary>Can I use Pro on more than one PC?</summary><p>Yes. Pro comes from the Microsoft Store and works on your PCs signed in with the same Microsoft account.</p></details>
     <details><summary>Windows says it protected my PC when I run the installer.</summary><p>New programs can show this SmartScreen notice until enough people have installed them. Check that the publisher shown is [PUBLISHER], then choose "More info" and "Run anyway".</p></details>
+    <details><summary>Is there a Mac version?</summary><p>It&#x27;s on its way: the free Boka for macOS 14 or later is in the works. Boka Pro is on Windows for now.</p></details>
     <details><summary>Is Pro a subscription?</summary><p>No. You pay once and keep it, with updates included. The only ongoing cost is your cloud AI service, if you use one.</p></details>
   </div>
 </section>
 
-<section class="band final">
+<section class="band final" id="download">
   <div class="wrap">
     <h2>Give your mouse a week off</h2>
     <p style="font-size:18px;opacity:.92">Free with a local AI. Two minutes to set up.</p>
-    <div class="ctas"><a class="btn primary" href="https://github.com/crashbell/boka/releases/download/v1.0.0/Boka-Setup-1.0.0.exe">Download Boka for Windows</a></div>
-    <p class="small" style="color:#e6e8ff;margin-top:18px">SHA-256: <code style="overflow-wrap:anywhere">32829eb807b4f644513991b0e8d990a1fac94d8ca00d5f630b81682b293e4bb9</code></p>
+    <div class="ctas"><a class="btn primary" href="https://github.com/crashbell/boka/releases/download/v1.0.0/Boka-Setup-1.0.0.exe">Download for Windows</a><a class="btn primary soon" href="#download">Mac: coming soon</a></div>
+    <p class="small" style="color:#e6e8ff;margin-top:18px">Windows installer SHA-256: <code style="overflow-wrap:anywhere">32829eb807b4f644513991b0e8d990a1fac94d8ca00d5f630b81682b293e4bb9</code></p>
   </div>
 </section>
 
@@ -259,7 +261,7 @@ footer .logo img{width:24px;height:24px;border-radius:7px}
   <div class="wrap">
     <span class="logo"><img src="boka-512.png" alt="">Boka</span>
     <a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="https://account.microsoft.com/billing/orders">My purchases</a><a href="mailto:">Contact</a>
-    <span class="fine">© 2026 [PUBLISHER]. Windows is a trademark of Microsoft. Other product names belong to their owners. Boka is not made by or affiliated with any AI provider.</span>
+    <span class="fine">© 2026 [PUBLISHER]. Windows is a trademark of Microsoft. Mac and macOS are trademarks of Apple Inc. Other product names belong to their owners. Boka is not made by or affiliated with any AI provider.</span>
   </div>
 </footer>
 </body>
