@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy - Boka</title>
+<link rel="icon" href="boka-512.png"><style>
+:root{color-scheme:light dark}body{margin:0;background:light-dark(#fff,#101116);color:light-dark(#14151b,#eceef4);
+font:16px/1.6 "Segoe UI",system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:32px max(5vw,16px) 64px}
+a{color:#5b4ef0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.65 "Segoe UI",system-ui,sans-serif}
+</style></head><body><main><p><a href="index.html">&larr; Boka</a></p><pre>BOKA PRIVACY POLICY
+
+Effective date: 21 December 2026
+Publisher: [PUBLISHER] (&quot;we&quot;, &quot;us&quot;)
+Contact: [CONTACT EMAIL]
+
+This policy explains what the Boka desktop app (&quot;Boka&quot;) does with your information. In short: Boka runs on
+your PC, we do not run any servers that receive your data, and the only information that leaves your PC is
+what Boka sends to the AI service you choose, so it can do what you ask.
+
+
+1. WHAT BOKA DOES
+
+Boka is an assistant that operates your Windows PC for you. You ask it something by voice or by typing, and
+it looks at your screen, clicks, types and reads, using an AI service that you choose and pay for directly.
+
+
+2. INFORMATION THAT STAYS ON YOUR PC
+
+ - Your voice. Speech is turned into text on your PC by a speech model that runs locally. Audio is never
+   recorded to a file and never sent anywhere.
+ - Your API keys. Keys for AI services are encrypted with your Windows account: in Windows Credential
+   Manager, or in the Microsoft Store version in Boka&#x27;s own data folder (Windows DPAPI). They are never
+   stored in plain text and never sent to us.
+ - Your settings, in %LOCALAPPDATA%\Boka.
+ - Activity logs, in %LOCALAPPDATA%\Boka. To help diagnose problems, the logs contain your requests (typed
+   or as recognised from speech), the start of each reply, the names of the tools Boka used, and error
+   details. Logs are limited in size; the oldest entries are deleted automatically. You can delete them at
+   any time in Settings &gt; Privacy. Logs are only sent to anyone if you choose to send them, for example when
+   you ask us for support.
+ - Notes and screenshots you ask Boka to make, saved in Documents\Boka and Pictures\Boka.
+
+Text recognition on screenshots (OCR) uses the recognition built into Windows and runs on your PC.
+
+
+3. INFORMATION SENT TO THE AI SERVICE YOU CHOOSE
+
+To work out what to do, Boka sends the AI service you selected in Settings (for example Anthropic, OpenAI,
+Google, OpenRouter, DeepSeek, Mistral, Groq or xAI, or a local AI app such as Ollama or LM Studio):
+
+ - your request, and the conversation so far (a conversation restarts after a break, as set in Settings);
+ - screenshots of your screen, or parts of it, while Boka is working on a request;
+ - text and the names of buttons, fields and windows that Boka reads from your screen;
+ - the results of the actions Boka takes (for example, text it read from a web page).
+
+This may include anything visible on your screen at the time, including personal information. Close
+private windows (banking, passwords, health or other sensitive information) before asking Boka to work.
+
+You use the AI service under your own account and its terms. That service&#x27;s own privacy policy governs how
+it handles what it receives, including whether it stores it or uses it to train models. We do not receive
+a copy. If you choose a local AI app (Ollama or LM Studio), this information stays on your PC.
+
+
+4. OTHER CONNECTIONS BOKA MAKES
+
+ - Speech model download: the first time you set up voice, Boka downloads the speech model (about 100 MB)
+   from the sherpa-onnx project&#x27;s release page on GitHub. GitHub sees your IP address as with any download.
+ - Websites you ask for: when your request needs a website (for example a search, a map or Wikipedia),
+   Boka opens it in your web browser. Those sites see the visit as they would if you opened them yourself.
+ - Microsoft Store version: Boka Pro asks Windows whether you have bought it or are in its free trial.
+   Microsoft&#x27;s Store service answers this under Microsoft&#x27;s own privacy statement. Boka makes no license
+   checks of its own. The free Boka makes no license checks at all.
+ - Website version: after you enter a license key, Boka contacts our merchant of record, Polar (polar.sh),
+   when it activates the key, when it starts, and about once a day, to confirm that the license is
+   still active. It sends the license key, our store&#x27;s identifier, the label &quot;Boka on Windows&quot; and a one-way
+   code derived from your Windows installation (so your PCs can be told apart; it cannot be turned back
+   into anything about your PC). Polar sees your IP address as with any internet connection. Without a
+   license key, Boka makes no license checks.
+ - Boka does not include analytics, advertising or tracking, and this version does not check for updates.
+
+
+5. PURCHASES
+
+In the Microsoft Store, Microsoft sells Boka and processes your payment under its own privacy statement; we
+receive sales reports from Microsoft, not your payment details. On our website, where offered, Polar
+(polar.sh), our merchant of record, processes your name, email address and payment details under its own
+privacy policy, and we receive what a merchant needs to provide the service (for example your email
+address and purchase status). Boka itself sends Polar only what is described under &quot;Website version&quot; above.
+
+
+6. YOUR CHOICES AND CONTROL
+
+ - Choose which AI service Boka uses, or a local one that keeps everything on your PC.
+ - Turn listening off in Settings &gt; Voice, or pause it from the menu.
+ - Moving to Boka Pro: when Boka Pro starts for the first time, it copies the free Boka&#x27;s settings,
+   learned tasks and speech model from that app&#x27;s folder on your PC. Nothing is sent anywhere.
+ - Learned tasks: when &quot;Learn my tasks&quot; is on, Boka keeps the steps of desktop tasks it finished for
+   you (for example the app it opened and the text it wrote) in a file on your PC, so it can repeat them
+   faster. They are never sent anywhere. Turn this off or forget them in Settings &gt; While Boka works.
+ - Delete the activity logs in Settings &gt; Privacy.
+ - Uninstalling Boka removes its settings, logs, learned tasks, speech model, saved API keys and license key. The website
+   version also frees this PC&#x27;s place on your license, and keeps a record of when the Pro trial started so
+   the trial does not start again. Your notes and screenshots in Documents and Pictures (in a Boka or Boka Pro folder) are kept;
+   delete them yourself if you wish.
+ - To ask about your information, contact [CONTACT EMAIL]. Because we do not receive your data, we
+   usually hold nothing about you beyond what you send us (for example, a support email) and your purchase
+   record.
+
+
+7. CHILDREN
+
+Boka is not intended for anyone under [MINIMUM AGE].
+
+
+8. CHANGES TO THIS POLICY
+
+If we change this policy, the new version comes with an update of Boka, and Boka asks you to agree to it
+before you continue to use it.
+
+
+9. CONTACT
+
+[PUBLISHER]
+[CONTACT EMAIL]
+[WEBSITE]
+</pre></main></body></html>
