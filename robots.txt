@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boka.simpleproducts.app/sitemap.xml
